@@ -113,3 +113,5 @@ function sanitizeUser(user) {
 }
 
 module.exports = { register, login, getProfile, signToken, sanitizeUser };
+
+// @staged 2025-06-06
