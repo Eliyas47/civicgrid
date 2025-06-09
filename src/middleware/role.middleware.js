@@ -71,3 +71,5 @@ function hasRole(userRole, allowedRoles) {
 }
 
 module.exports = { requireRole, hasRole, ROLES };
+
+// @staged 2025-06-09
