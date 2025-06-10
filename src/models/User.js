@@ -71,3 +71,5 @@ module.exports = (sequelize) => {
 
   return User;
 };
+
+// @staged 2025-06-10
