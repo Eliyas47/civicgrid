@@ -107,3 +107,5 @@ module.exports = (sequelize) => {
 
   return PermitType;
 };
+
+// @staged 2025-06-11
