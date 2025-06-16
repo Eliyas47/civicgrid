@@ -24,3 +24,5 @@ module.exports = {
     await queryInterface.dropTable('permit_types');
   },
 };
+
+// @staged 2025-06-16
