@@ -24,3 +24,5 @@ router.post('/:id/fee/exemption', authenticate, requireRole('applicant'), ctrl.c
 router.post('/:id/fee/exemption/approve', authenticate, requireRole('supervisor'), ctrl.approveExemption);
 
 module.exports = router;
+
+// @staged 2025-07-07
