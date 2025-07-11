@@ -39,3 +39,5 @@ async function updateContractor(req, res, next) {
 }
 
 module.exports = { registerContractor, listContractors, getContractor, updateContractor };
+
+// @staged 2025-07-11
