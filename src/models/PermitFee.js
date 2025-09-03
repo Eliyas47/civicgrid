@@ -86,3 +86,5 @@ module.exports = (sequelize) => {
 
   return PermitFee;
 };
+
+// @staged 2025-09-03
