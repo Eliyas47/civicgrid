@@ -57,3 +57,5 @@ module.exports = (sequelize) => {
 
   return FeePayment;
 };
+
+// @staged 2025-09-05
