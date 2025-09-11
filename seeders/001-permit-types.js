@@ -209,3 +209,5 @@ module.exports = {
     await queryInterface.bulkDelete('permit_types', null, {});
   },
 };
+
+// @staged 2025-09-11
