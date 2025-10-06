@@ -12,3 +12,5 @@ router.post('/:seq/outcome', authenticate, requireRole('inspector'), ctrl.record
 router.post('/:seq/skip', authenticate, requireRole('supervisor'), ctrl.skipInspection);
 
 module.exports = router;
+
+// @staged 2025-10-06
