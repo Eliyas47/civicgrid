@@ -12,3 +12,5 @@ router.post('/:id/resolve', authenticate, requireRole('inspector'), ctrl.resolve
 router.post('/:id/dismiss', authenticate, requireRole('supervisor'), ctrl.dismissViolation);
 
 module.exports = router;
+
+// @staged 2025-11-06
