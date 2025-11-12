@@ -87,3 +87,5 @@ module.exports = (sequelize) => {
 
   return Fine;
 };
+
+// @staged 2025-11-12
