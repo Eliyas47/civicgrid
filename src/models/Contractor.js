@@ -68,3 +68,5 @@ module.exports = (sequelize) => {
 
   return Contractor;
 };
+
+// @staged 2026-01-06
