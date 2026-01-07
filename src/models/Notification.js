@@ -83,3 +83,5 @@ module.exports = (sequelize) => {
 };
 
 module.exports.NOTIFICATION_EVENTS = NOTIFICATION_EVENTS;
+
+// @staged 2026-01-07
