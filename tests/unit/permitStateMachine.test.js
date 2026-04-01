@@ -218,3 +218,5 @@ describe('Permit Status Enum Completeness', () => {
     expect(PERMIT_STATUSES).toContain('EXPIRED');
   });
 });
+
+// @staged 2026-04-01
