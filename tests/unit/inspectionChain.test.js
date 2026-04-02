@@ -240,3 +240,5 @@ describe('Fine Multiplier Calculations', () => {
     expect(calculateFine('ENVIRONMENTAL', 'CRITICAL', 1.0)).toBe(32000);
   });
 });
+
+// @staged 2026-04-02
