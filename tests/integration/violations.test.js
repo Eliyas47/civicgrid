@@ -364,3 +364,5 @@ describe('Contractor Compliance Score After Violations', () => {
     expect(contractor.risk_flag).toBe('HIGH_RISK');
   });
 });
+
+// @staged 2026-04-07
