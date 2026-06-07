@@ -17,6 +17,20 @@ services:
       timeout: 5s
       retries: 10
 
+  db_test:
+    image: postgres:15.7-alpine
+    environment:
+      POSTGRES_DB: civicgrid_test
+      POSTGRES_USER: civicgrid
+      POSTGRES_PASSWORD: civicgrid_pass
+    ports:
+      - '5433:5432'
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U civicgrid -d civicgrid_test']
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
   app:
     build: .
     ports:

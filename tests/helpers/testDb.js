@@ -1,6 +1,13 @@
 'use strict';
 
-require('dotenv').config({ path: '.env.test' });
+// Load .env.test if present, fall back to .env (used inside Docker container)
+const fs = require('fs');
+const dotenv = require('dotenv');
+if (fs.existsSync('.env.test')) {
+  dotenv.config({ path: '.env.test' });
+} else {
+  dotenv.config({ path: '.env' });
+}
 
 const { sequelize } = require('../../src/models');
 const { buildUsers, buildContractors, buildPermitTypes, buildFeeSchedules } = require('../fixtures');
