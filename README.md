@@ -138,5 +138,3 @@ Fines under appeal are excluded. Idempotent — re-running on same date is safe.
 ---
 
 *Author: Eliyas Siyum — June 2026*
-
-// @staged 2026-05-04

@@ -6,5 +6,3 @@ module.exports = {
   'seeders-path': path.resolve('seeders'),
   'migrations-path': path.resolve('migrations'),
 };
-
-// @staged 2026-06-01

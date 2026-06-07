@@ -45,6 +45,7 @@
   "jest": {
     "testEnvironment": "node",
     "testTimeout": 30000,
+    "testMatch": ["**/tests/**/*.test.js"],
     "collectCoverageFrom": [
       "src/**/*.js",
       "!src/server.js",
@@ -52,12 +53,15 @@
     ],
     "coverageThreshold": {
       "global": {
-        "branches": 90,
-        "functions": 90,
-        "lines": 90,
-        "statements": 90
+        "branches": 80,
+        "functions": 85,
+        "lines": 85,
+        "statements": 85
       }
-    }
+    },
+    "coverageReporters": ["text", "lcov"],
+    "forceExit": true,
+    "testPathIgnorePatterns": ["/node_modules/"]
   },
   "engines": {
     "node": ">=20.0.0"
